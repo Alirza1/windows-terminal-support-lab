@@ -1,0 +1,13 @@
+terminal,site,incident_build,incident_heartbeat,incident_launch,code,trace,recovery_build,recovery_launch
+HAR-01,Harbor,2.4.1,Online,Failed,CFG-17,042-3-HAR-01,2.4.0,Started
+HAR-02,Harbor,2.4.1,Online,Started,OK,042-3-HAR-02,2.4.1,Started
+HAR-03,Harbor,2.4.0,Online,Started,OK,042-3-HAR-03,2.4.0,Started
+HAR-04,Harbor,2.4.1,Online,Failed,CFG-17,042-3-HAR-04,2.4.0,Started
+RID-01,Ridge,2.4.0,Online,Started,OK,042-3-RID-01,2.4.0,Started
+RID-02,Ridge,2.4.1,Online,Failed,CFG-17,042-3-RID-02,2.4.0,Started
+RID-03,Ridge,2.4.1,Online,Started,OK,042-3-RID-03,2.4.1,Started
+RID-04,Ridge,2.4.0,Online,Started,OK,042-3-RID-04,2.4.0,Started
+GRO-01,Grove,2.4.1,Online,Started,OK,042-3-GRO-01,2.4.1,Started
+GRO-02,Grove,2.4.0,Online,Started,OK,042-3-GRO-02,2.4.0,Started
+GRO-03,Grove,2.4.0,Online,Started,OK,042-3-GRO-03,2.4.0,Started
+GRO-04,Grove,2.4.0,Online,Started,OK,042-3-GRO-04,2.4.0,Started

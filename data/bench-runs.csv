@@ -1,0 +1,16 @@
+run,settings,build,launch,code,source
+1,HAR-01,2.4.1,Failed,CFG-17,E07
+2,HAR-01,2.4.1,Failed,CFG-17,E07
+3,RID-02,2.4.1,Failed,CFG-17,E07
+4,HAR-02,2.4.1,Started,OK,E07
+5,HAR-01,2.4.1,Failed,CFG-17,E07
+6,HAR-01,2.4.1,Failed,CFG-17,E07
+7,HAR-01,2.4.0,Started,OK,E08
+8,HAR-02,2.4.0,Started,OK,E08
+9,RID-02,2.4.0,Started,OK,E08
+10,HAR-01,2.4.2,Started,OK,E11
+11,HAR-04,2.4.2,Started,OK,E11
+12,RID-02,2.4.2,Started,OK,E11
+13,GRO-01,2.4.2,Started,OK,E11
+14,HAR-02,2.4.2,Started,OK,E11
+15,RID-03,2.4.2,Started,OK,E12
